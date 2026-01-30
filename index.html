@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Mis XV Años - Ingrid Aleida</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display&display=swap" rel="stylesheet">
+
+<style>
+body{
+  margin:0;
+  text-align:center;
+  font-family:'Playfair Display',serif;
+  color:#1f5f55;
+  background:linear-gradient(
+    -45deg,
+    #dff2ec,   /* jade claro */
+    #5fa99c,   /* jade fuerte */
+    #f5f5f5,   /* plateado */
+    #bfe3d6    /* jade medio */
+  );
+  background-size:400% 400%;
+  animation:fondo 20s ease infinite;
+  overflow-x:hidden;
+}
+@keyframes fondo{
+  0%{background-position:0% 50%}
+  50%{background-position:100% 50%}
+  100%{background-position:0% 50%}
+}
+
+.container{
+  padding:30px;
+  position:relative;
+  z-index:2;
+}
+
+h1{
+  font-family:'Great Vibes',cursive; 
+  font-size:4em; 
+  color:#e6c97a;
+}
+h2{margin-top:-10px}
+
+.box{
+  background:linear-gradient(
+    -45deg,
+    rgba(223,242,236,0.95), /* jade claro */
+    rgba(95,169,156,0.55),  /* jade fuerte suave */
+    rgba(245,245,245,0.9),  /* plateado */
+    rgba(191,227,214,0.75)  /* jade medio */
+  );
+  backdrop-filter:blur(6px);
+  -webkit-backdrop-filter:blur(6px);
+  display:inline-block;
+  padding:34px 40px;
+  border-radius:38px;
+  max-width:880px;
+  box-shadow:0 8px 22px rgba(0,0,0,0.12);
+}
+.frase{
+  font-style:italic;
+  font-size:1.2em;
+}
+
+.lista{
+  list-style:none;
+  padding:0;
+  margin-top:18px;
+}
+.lista li{
+  margin:8px 0;
+  font-size:1.1em;
+}
+
+.boton-mapa{
+  display:inline-block;
+  margin-top:18px;
+  padding:12px 30px;
+  background:linear-gradient(45deg,#d4af37,#f5d76e);
+  color:#7a1f42;
+  text-decoration:none;
+  border-radius:30px;
+  font-weight:bold;
+}
+
+/* ⏳ CONTADOR */
+#contador{
+  margin-top:25px;
+  font-size:1.4em;
+  padding:16px 30px;
+  border-radius:30px;
+  background:rgba(255,255,255,0.25);
+  backdrop-filter:blur(8px);
+  -webkit-backdrop-filter:blur(8px);
+  box-shadow:0 0 18px rgba(212,175,55,0.4);
+}
+
+/* 🎵 MUSICA */
+.music-btn{
+  position:fixed;
+  bottom:20px;
+  right:20px;
+  width:55px;
+  height:55px;
+  background:#d4af37;
+  color:white;
+  font-size:26px;
+  border-radius:50%;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  cursor:pointer;
+  box-shadow:0 6px 15px rgba(0,0,0,.3);
+  z-index:5;
+}
+
+/* ✨ DESTELLOS */
+.sparkle{
+  position:fixed;
+  width:4px;
+  height:4px;
+  background:radial-gradient(
+    circle,
+    #ffffff,
+    #d4af37,   /* dorado */
+    #5fa99c    /* verde jade */
+  );
+  border-radius:50%;
+  animation:destello 7s linear infinite;
+  opacity:0;
+}
+@keyframes destello{
+  0%{transform:scale(0);opacity:0}
+  30%{opacity:.8;transform:scale(1)}
+  60%{opacity:.8}
+  100%{transform:scale(0);opacity:0}
+}
+
+/* ✨ LUZ AL TOCAR */
+.touch-light{
+  position:fixed;
+  width:18px;
+  height:18px;
+  background:radial-gradient(circle,#fff,#ffd700,transparent);
+  border-radius:50%;
+  pointer-events:none;
+  animation:luz .8s ease-out forwards;
+  z-index:10;
+}
+@keyframes luz{
+  from{transform:scale(.4);opacity:1}
+  to{transform:scale(2.5);opacity:0}
+}
+
+/* ✨ SOMBRA DORADA */
+h1,h2,.frase,.lista li,#contador{
+  text-shadow:
+    0 1px 2px rgba(212,175,55,.45),
+    0 0 6px rgba(220,220,220,.5);
+}
+
+/* 🌸 ANIMACIÓN ENTRADA */
+.fade-up{
+  opacity:0;
+  transform:translateY(20px);
+  animation:aparecer 1.6s ease forwards;
+}
+@keyframes aparecer{
+  to{opacity:1;transform:translateY(0)}
+}
+
+audio{display:none;}
+</style>
+</head>
+
+<body>
+
+<div class="sparkle" style="top:20%;left:15%;animation-delay:0s"></div>
+<div class="sparkle" style="top:40%;left:60%;animation-delay:2s"></div>
+<div class="sparkle" style="top:70%;left:30%;animation-delay:4s"></div>
+<div class="sparkle" style="top:25%;left:80%;animation-delay:1s"></div>
+
+<div class="container">
+<h1 class="fade-up">Mis XV Años</h1>
+<h2 class="fade-up">✨ Ingrid Aleida González Rivero ✨</h2>
+</p>
+
+<div class="box fade-up">
+<p class="frase">
+“Con la bendición de Dios y el amor infinito de mis padres, hoy dejo atrás mi niñez para comenzar una nueva etapa de mi vida. Por ello, tengo el honor de invitarte a celebrar conmigo mis XV años, una noche llena de ilusión, alegría y sueños compartidos.” ✨
+</p>
+
+<ul class="lista">
+<li>💖 <strong>Mis padres</strong></li>
+<li>Oscar Arturo González Fonseca</li>
+<li>Maleni Rivero</li>
+</ul>
+
+<ul class="lista">
+<li>💐 <strong>Mis padrinos de honor</strong></li>
+<li>Joel Alberto González Fonseca</li>
+<li>Karla Gabriela Bernal Sixto</li>
+</ul>
+
+<ul class="lista">
+<li>🕊️ <strong>Ceremonia Religiosa</strong></li>
+<li>Iglesia de Santa María Ozumbilla</li>
+<li>Hora: 15:00 hrs</li>
+</ul>
+
+<ul class="lista">
+<li>🎉 <strong>Recepción</strong></li>
+<li>Salón Ejidal "San Francisco"</li>
+<li>Laredo 9, Norchuca, 55749 Ojo de Agua, Méx.</li>
+</ul>
+
+<a class="boton-mapa" target="_blank"
+href="https://www.google.com/maps/search/?api=1&query=Salón+Ejidal+San+Francisco+Laredo+9+Ojo+de+Agua+Méx">
+📍 Ver ubicación en Google Maps
+</a>
+</div>
+
+<div id="contador">⏳</div>
+</div>
+
+<audio id="musica" loop>
+<source src="musica.mp3" type="audio/mpeg">
+</audio>
+
+<div class="music-btn" onclick="toggleMusic()">🎵</div>
+
+<script>
+const musica=document.getElementById("musica");
+let sonando=false;
+function toggleMusic(){
+  sonando?musica.pause():musica.play();
+  sonando=!sonando;
+}
+
+const fecha=new Date(2026,2,14,18,0,0).getTime();
+setInterval(()=>{
+  const ahora=new Date().getTime();
+  const diff=fecha-ahora;
+  if(diff<=0){
+    contador.innerHTML="⏳ ¡Hoy es el gran día! 🎉";
+    return;
+  }
+  const d=Math.floor(diff/(1000*60*60*24));
+  const h=Math.floor((diff/(1000*60*60))%24);
+  const m=Math.floor((diff/(1000*60))%60);
+  const s=Math.floor((diff/1000)%60);
+  contador.innerHTML=`⏳ ${d} días ${h} hrs ${m} min ${s} seg`;
+},1000);
+
+document.addEventListener("click",e=>{
+  const luz=document.createElement("div");
+  luz.className="touch-light";
+  luz.style.left=(e.clientX-9)+"px";
+  luz.style.top=(e.clientY-9)+"px";
+  document.body.appendChild(luz);
+  setTimeout(()=>luz.remove(),800);
+});
+</script>
+
+</body>
+</html>
